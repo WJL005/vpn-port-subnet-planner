@@ -1,0 +1,39 @@
+# Secrets and real credentials
+.env
+.env.*
+!.env.example
+*.ovpn
+!examples/*.ovpn.example
+*.crt
+*.key
+*.csr
+*.p12
+*.pfx
+crl.pem
+data.db
+*.db
+*.sqlite
+*_TOKEN*
+*password*
+!*password*.md.example
+
+# Logs and generated reports
+*.log
+*.csv
+!examples/*.csv.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local overrides
+local/
+private/
